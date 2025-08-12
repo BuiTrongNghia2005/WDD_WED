@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopTheBear.com - Wireframe</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background-color: #222;
+            color: white;
+            padding: 1rem 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .logo span {
+            color: orange;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .hero {
+            background-color: #333;
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.contentstack.io/v3/assets/bltb6535d4a91b31602/blt8bdb373c9e31c4b5/62a9efc20379c4597c86d1c2/SEA_Game_Changers_Primary_Banner.jpg');
+            background-size: cover;
+        }
+        
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: orange;
+        }
+        
+        .wireframe-section {
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .wireframe {
+            border: 2px dashed #ccc;
+            padding: 1rem;
+            margin: 1rem 0;
+            min-height: 400px;
+            position: relative;
+        }
+        
+        .wireframe-label {
+            position: absolute;
+            top: -12px;
+            left: 10px;
+            background: white;
+            padding: 0 10px;
+            font-weight: bold;
+            color: orange;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+        
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .btn {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        .cart-items {
+            border: 1px solid #ddd;
+            margin-bottom: 1rem;
+        }
+        
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .header-content {
+                flex-direction: column;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Shop<span>TheBear</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Trang chủ</a></li>
+                        <li><a href="#profile">Tài khoản</a></li>
+                        <li><a href="#cart">Giỏ hàng</a></li>
+                        <li><a href="#login">Đăng nhập</a></li>
+                        <li><a href="#contact">Liên hệ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <div class="hero">
+        <div class="container">
+            <h1>SHOP THE BEAR - UY TÍN HÀNG ĐẦU</h1>
+            <p>Nơi mua bán tài khoản Liên Quân giá tốt nhất</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- Trang chủ -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG CHỦ</h2>
+            <div class="wireframe" id="home">
+                <span class="wireframe-label">Trang chủ</span>
+                
+                <div class="product-banner">
+                    <img src="logo.png" alt="Banner khuyến mãi đặc biệt với các ưu đãi lớn" style="width: 100%;">
+                </div>
+
+                <h3>Khuyến mãi đặc biệt</h3>
+                <div style="background: #ffeb3b; padding: 1rem; border-radius: 5px; margin-bottom: 2rem; text-align: center;">
+                    <h4>GIẢM GIÁ 30% CÁC TÀI KHOẢN</h4>
+                    <div id="countdown" style="font-size: 1.5rem; font-weight: bold; color: #e53935;"></div>
+                    <p>Thời gian ưu đãi còn lại</p>
+                </div>
+                
+                <h3>Tài khoản nổi bật</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="Screenshot 2025-08-12 190935.png" alt="Tài khoản Rank S với 100+ skin hiếm" style="width: 100%; margin-bottom: 1rem;">
+                        <h4>Tài khoản Rank S</h4>
+                        <p>100+ skin hiếm · Rank S++</p>
+                        <p class="price">3.500.000 VND</p>
+                        <button class="btn" onclick="addToCart('Tài khoản Rank S', 3500000)">Thêm vào giỏ</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="Screenshot 2025-08-12 191006.png"Tài khoản Rank A Liên Quân với skin giới hạn" style="width: 100%; margin-bottom: 1rem;">
+                        <h4>Tài khoản Rank A</h4>
+                        <p>50+ skin · Rank A++</p>
+                        <p class="price">2.000.000 VND</p>
+                        <button class="btn" onclick="addToCart('Tài khoản Rank A', 2000000)">Thêm vào giỏ</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="Screenshot 2025-08-12 191037.png" alt="Tài khoản Rank B Liên Quân" style="width: 100%; margin-bottom: 1rem;">
+                        <h4>Tài khoản Rank B</h4>
+                        <p>30+ skin · Rank B</p>
+                        <p class="price">1.200.000 VND</p>
+                        <button class="btn" onclick="addToCart('Tài khoản Rank B', 1200000)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                
+                <h3>Tin tức & Hướng dẫn</h3>
+                <div class="news-section">
+                    <div class="news-card">
+                        <h4>Hướng dẫn đổi thông tin tài khoản</h4>
+                        <p>Nắm vững quy trình đổi thông tin tài khoản sau khi mua...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trang đăng nhập -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG ĐĂNG NHẬP</h2>
+            <div class="wireframe" id="login">
+                <span class="wireframe-label">Đăng nhập</span>
+                
+                <div style="max-width: 500px; margin: 0 auto;">
+                    <h3>Đăng nhập tài khoản ShopTheBear</h3>
+                    
+                    <div class="form-group">
+                        <label for="username">Tên đăng nhập</label>
+                        <input type="text" id="username" placeholder="Nhập tên đăng nhập">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Mật khẩu</label>
+                        <input type="password" id="password" placeholder="Nhập mật khẩu">
+                    </div>
+                    
+                    <div class="form-group">
+                        <button class="btn" style="width: 100%;" onclick="loginUser()">Đăng nhập</button>
+                    </div>
+                    <div id="loginError" style="color:red; margin-top:1rem;"></div>
+                    
+                    <p>Chưa có tài khoản? <a href="#register">Đăng ký ngay</a></p>
+                    <p><a href="#">Quên mật khẩu?</a></p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trang đăng ký -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG ĐĂNG KÝ</h2>
+            <div class="wireframe" id="register">
+                <span class="wireframe-label">Đăng ký</span>
+                
+                <div style="max-width: 500px; margin: 0 auto;">
+                    <h3>Tạo tài khoản ShopTheBear</h3>
+                    
+                    <div class="form-group">
+                        <label for="reg-username">Tên đăng nhập</label>
+                        <input type="text" id="reg-username" placeholder="Nhập tên đăng nhập">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" placeholder="Nhập email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reg-password">Mật khẩu</label>
+                        <input type="password" id="reg-password" placeholder="Nhập mật khẩu">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reg-confirm">Xác nhận mật khẩu</label>
+                        <input type="password" id="reg-confirm" placeholder="Nhập lại mật khẩu">
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="checkbox" id="agree-terms">
+                        <label for="agree-terms">Tôi đồng ý với điều khoản của ShopTheBear</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button class="btn" style="width: 100%;" onclick="registerUser()">Đăng ký</button>
+                    </div>
+                    <div id="registerError" style="color:red; margin-top:1rem;"></div>
+                    
+                    <p>Đã có tài khoản? <a href="#login">Đăng nhập ngay</a></p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trang liên hệ -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG LIÊN HỆ</h2>
+            <div class="wireframe" id="contact">
+                <span class="wireframe-label">Liên hệ</span>
+                
+                <div style="display: flex; gap: 2rem;">
+                    <div style="flex: 1;">
+                        <h3>Thông tin liên hệ</h3>
+                        <p><strong>Email:</strong> support@shopthebear.com</p>
+                        <p><strong>Hotline:</strong> 1900 8888</p>
+                        <p><strong>Zalo:</strong> 0988 888 888</p>
+                        <p><strong>Facebook:</strong> fb.com/shopthebear</p>
+                        
+                        <h3 style="margin-top: 2rem;">Hỗ trợ 24/7</h3>
+                        <img src="Screenshot 2025-08-12 191037.png" alt="Hỗ trợ Liên Quân Mobile 24/7" style="width: 100%;">
+                    </div>
+                    
+                    <div style="flex: 1;">
+                        <h3>Gửi thắc mắc cho chúng tôi</h3>
+                        
+                        <div class="form-group">
+                            <label for="contact-name">Họ tên</label>
+                            <input type="text" id="contact-name" placeholder="Nhập họ tên">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" placeholder="Nhập email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Tiêu đề</label>
+                            <input type="text" id="contact-subject" placeholder="Nhập tiêu đề">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Nội dung</label>
+                            <textarea id="contact-message" rows="5" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button class="btn">Gửi tin nhắn</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trang profile -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG HỒ SƠ</h2>
+            <div class="wireframe" id="profile">
+                <span class="wireframe-label">Hồ sơ cá nhân</span>
+                
+                <div style="display: flex; gap: 2rem;">
+                    <div style="flex: 1; max-width: 300px;">
+                        <div style="text-align: center;">
+                            <img src="https://huyhoa.com/wp-content/uploads/2022/05/hinh-anh-lien-quan-sword-art-online.jpg" alt="Ảnh đại diện người dùng" style="width: 150px; height: 150px; border-radius: 50%; margin-bottom: 1rem;">
+                            <h3>Nguyễn Văn A</h3>
+                            <p>Thành viên từ: 10/2023</p>
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <h4>Menu cá nhân</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;"><a href="#">Thông tin cá nhân</a></li>
+                                <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;"><a href="#">Đơn hàng của tôi</a></li>
+                                <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;"><a href="#">Đổi mật khẩu</a></li>
+                                <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;"><a href="#">Thoát</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div style="flex: 2;">
+                        <h3>Thông tin cá nhân</h3>
+                        
+                        <div class="form-group">
+                            <label for="profile-name">Họ tên</label>
+                            <input type="text" id="profile-name" value="Nguyễn Văn Nam">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="profile-phone">Số điện thoại</label>
+                            <input type="tel" id="profile-phone" value="0988 888 888">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="profile-email">Email</label>
+                            <input type="email" id="profile-email" value="nguyenvana@gmail.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="profile-address">Địa chỉ</label>
+                            <textarea id="profile-address" rows="3" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">123 Đường ABC, Quận 1, TP.HCM</textarea>
+                        </div>
+                        
+                        <button class="btn">Cập nhật thông tin</button>
+                        
+                        <h3 style="margin-top: 2rem;">Lịch sử đơn hàng</h3>
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <thead>
+                                <tr style="background-color: #f5f5f5;">
+                                    <th style="padding: 0.5rem; text-align: left; border-bottom: 1px solid #ddd;">Mã đơn</th>
+                                    <th style="padding: 0.5rem; text-align: left; border-bottom: 1px solid #ddd;">Ngày mua</th>
+                                    <th style="padding: 0.5rem; text-align: left; border-bottom: 1px solid #ddd;">Tổng tiền</th>
+                                    <th style="padding: 0.5rem; text-align: left; border-bottom: 1px solid #ddd;">Trạng thái</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">#DH12345</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">15/10/2023</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">3.500.000 VND</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd; color: green;">Hoàn thành</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">#DH12344</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">10/10/2023</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd;">2.000.000 VND</td>
+                                    <td style="padding: 0.5rem; border-bottom: 1px solid #ddd; color: green;">Hoàn thành</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trang giỏ hàng -->
+        <div class="wireframe-section">
+            <h2 class="page-title">TRANG GIỎ HÀNG</h2>
+            <div class="wireframe" id="cart">
+                <span class="wireframe-label">Giỏ hàng</span>
+                
+                <div style="display: flex; gap: 2rem;">
+                    <div style="flex: 2;">
+                        <h3>Sản phẩm đã chọn</h3>
+                        
+                        <div class="cart-items">
+                            <!-- Cart items will be dynamically inserted here -->
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <button class="btn">Tiếp tục mua hàng</button>
+                        </div>
+                    </div>
+                    
+                    <div style="flex: 1;">
+                        <h3>Thanh toán</h3>
+                        
+                        <div style="background-color: #f9f9f9; padding: 1.5rem; border-radius: 5px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                                <span>Tạm tính:</span>
+                                <span>4.700.000 VND</span>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                                <span>Giảm giá:</span>
+                                <span>-200.000 VND</span>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem; margin: 2rem 0;">
+                                <span>Tổng cộng:</span>
+                                <span>4.500.000 VND</span>
+                            </div>
+                            
+                            <button class="btn" style="width: 100%; margin-bottom: 1rem;" onclick="checkout()">Tiến hành thanh toán (<span data-total>${calculateTotal().toLocaleString()}</span> VND)</button>
+                            
+                            <div style="text-align: center;">
+                                <img src="https://cdn.tgdd.vn/2021/10/banner/MOMO-1200x628-2.png" alt="Các kênh thanh toán Momo, ZaloPay, Ngân hàng, Visa" style="width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 ShopTheBear.com - Mua bán tài khoản Liên Quân uy tín</p>
+            <p>Địa chỉ: 40 Xã Đàn, Quận Đống Đa, TP.Hà Nội | Hotline: 1900 8888</p>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown timer
+        function updateCountdown() {
+            // Set the date we're counting down to (24 hours from now)
+            const countdownDate = new Date();
+            countdownDate.setDate(countdownDate.getDate() + 1);
+            
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+            
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById("countdown").innerHTML = 
+                `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown(); // Initial call
+        let cartItems = [];
+        
+        function addToCart(name, price) {
+            cartItems.push({name, price, id: Date.now()});
+            updateCartUI();
+            alert('Đã thêm "' + name + '" vào giỏ hàng');
+        }
+        
+        function loginUser() {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            if(!username || !password) {
+                document.getElementById('loginError').textContent = 'Vui lòng điền đầy đủ thông tin';
+                return;
+            }
+            
+            // Simulate successful login
+            document.getElementById('loginError').textContent = '';
+            alert('Đăng nhập thành công!');
+            window.location.href = '#profile';
+        }
+        
+        function registerUser() {
+            const username = document.getElementById('reg-username').value;
+            const email = document.getElementById('reg-email').value;
+            const password = document.getElementById('reg-password').value;
+            const confirm = document.getElementById('reg-confirm').value;
+            const agree = document.getElementById('agree-terms').checked;
+            
+            if(!username || !email || !password || !confirm) {
+                document.getElementById('registerError').textContent = 'Vui lòng điền đầy đủ thông tin';
+                return;
+            }
+            
+            if(password !== confirm) {
+                document.getElementById('registerError').textContent = 'Mật khẩu không khớp';
+                return;
+            }
+            
+            if(!agree) {
+                document.getElementById('registerError').textContent = 'Vui lòng đồng ý với điều khoản';
+                return;
+            }
+            
+            // Simulate successful registration
+            document.getElementById('registerError').textContent = '';
+            alert('Đăng ký thành công! Mời đăng nhập');
+            window.location.href = '#login';
+        }
+        
+        function checkout() {
+            if(cartItems.length === 0) {
+                alert('Giỏ hàng trống!');
+                return;
+            }
+            // Add payment processing logic here
+            alert('Thanh toán thành công! Tổng: ' + calculateTotal() + ' VND');
+            cartItems = [];
+            updateCartUI();
+        }
+        
+        function calculateTotal() {
+            return cartItems.reduce((sum, item) => sum + item.price, 0);
+        }
+        
+        function removeFromCart(button) {
+            const id = parseInt(button.getAttribute('data-id'));
+            cartItems = cartItems.filter(item => item.id !== id);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const cartContainer = document.querySelector('.cart-items');
+            cartContainer.innerHTML = '';
+            
+            cartItems.forEach(item => {
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <div style="display: flex; align-items: center;">
+                        <img src="#" alt="${item.name}" style="width: 80px; margin-right: 1rem;">
+                        <div>
+                            <h4>${item.name}</h4>
+                            <p>${item.price.toLocaleString()} VND</p>
+                        </div>
+                    </div>
+                    <div style="text-align: right;">
+                        <button onclick="removeFromCart(this)" data-id="${item.id}" style="color: red; border: none; background: none; cursor: pointer;">Xóa</button>
+                    </div>`;
+                cartContainer.appendChild(cartItem);
+            });
+            
+            // Update total
+            document.querySelector('[data-total]').textContent = calculateTotal().toLocaleString() + ' VND';
+        }
+    </script>
+</body>
+</html>
